@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | BlueHaven Healthcare Solutions</title>
+  <meta
+    name="description"
+    content="Contact BlueHaven Healthcare Solutions to schedule a consultation for accreditation readiness, compliance audits, documentation support, and ongoing compliance guidance."
+  />
+
+  <!-- Bootstrap 5 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar py-2">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="small-text">BlueHaven Healthcare Solutions</div>
+      <div class="small-text">Compliance Without the Chaos</div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <div class="logo-mark me-2">BH</div>
+        <div>
+          <span class="brand-name">BlueHaven</span>
+          <span class="brand-subtitle d-block">Healthcare Solutions</span>
+        </div>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <a class="btn btn-brand" href="#contact-form">Schedule a Consultation</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero-section">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-9">
+          <p class="section-eyebrow">Contact Us</p>
+          <h1 class="page-title mb-4">Let’s Talk About Your Compliance and Accreditation Needs</h1>
+          <p class="page-subtext mx-auto">
+            Whether you are preparing for survey, cleaning up documentation systems,
+            or looking for ongoing compliance support, BlueHaven is here to help
+            you move forward with more structure and less stress.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+
+        <!-- Left Side -->
+        <div class="col-lg-5">
+          <p class="section-eyebrow">Get in Touch</p>
+          <h2 class="section-title mb-4">We’d Love to Hear From You</h2>
+          <p class="section-text">
+            Use the form to tell us a little about your organization and what kind
+            of support you are looking for. We will follow up to discuss your needs
+            and the best next step.
+          </p>
+
+          <div class="contact-info-wrap mt-4">
+            <div class="contact-info-card">
+              <h3>Email</h3>
+              <p><a href="mailto:info@bluehavenhealthcare.com">info@bluehavenhealthcare.com</a></p>
+            </div>
+
+            <div class="contact-info-card">
+              <h3>Phone</h3>
+              <p><a href="tel:+10000000000">(000) 000-0000</a></p>
+            </div>
+
+            <div class="contact-info-card">
+              <h3>Service Area</h3>
+              <p>DME providers and small healthcare organizations nationwide</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="col-lg-7">
+          <div id="contact-form" class="contact-form-card">
+            <h3 class="mb-4">Request a Consultation</h3>
+
+            <form action="#" method="post">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label">First Name</label>
+                  <input type="text" class="form-control" id="firstName" name="firstName" required />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label">Last Name</label>
+                  <input type="text" class="form-control" id="lastName" name="lastName" required />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" class="form-control" id="email" name="email" required />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" />
+                </div>
+
+                <div class="col-12">
+                  <label for="company" class="form-label">Company Name</label>
+                  <input type="text" class="form-control" id="company" name="company" />
+                </div>
+
+                <div class="col-12">
+                  <label for="serviceType" class="form-label">Service Needed</label>
+                  <select class="form-select" id="serviceType" name="serviceType">
+                    <option selected disabled>Select an option</option>
+                    <option>Survey Ready in 30 Days</option>
+                    <option>Compliance Audit & Gap Report</option>
+                    <option>Policy & Log Setup</option>
+                    <option>Ongoing Compliance Support</option>
+                    <option>Not Sure Yet</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="timeline" class="form-label">When do you need support?</label>
+                  <select class="form-select" id="timeline" name="timeline">
+                    <option selected disabled>Select a timeframe</option>
+                    <option>Immediately</option>
+                    <option>Within 30 days</option>
+                    <option>Within 60 days</option>
+                    <option>Just exploring options</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="message" class="form-label">How can we help?</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us a little about your organization, your current compliance concerns, or what kind of support you are looking for."
+                  ></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn btn-brand btn-lg w-100">Submit Inquiry</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- What to Expect -->
+  <section class="section-padding bg-soft">
+    <div class="container">
+      <div class="text-center section-header">
+        <p class="section-eyebrow">What to Expect</p>
+        <h2 class="section-title">Our Process Starts with a Conversation</h2>
+        <p class="section-subtext mx-auto">
+          Once you reach out, we will review your inquiry and connect with you to
+          better understand your organization, timeline, and biggest compliance concerns.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="why-card h-100">
+            <h3>1. Submit Your Inquiry</h3>
+            <p>Tell us what kind of support you need and share any relevant timing or concerns.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-card h-100">
+            <h3>2. Initial Review</h3>
+            <p>We review your message and identify the best next step based on your needs.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-card h-100">
+            <h3>3. Consultation Call</h3>
+            <p>We discuss your current situation, goals, survey readiness, and areas of concern.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="why-card h-100">
+            <h3>4. Recommended Path</h3>
+            <p>We outline the service that best fits your organization and provide a clear next step.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ / Reassurance -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="faq-card h-100">
+            <h3>Not sure which service you need?</h3>
+            <p class="mb-0">
+              That is completely okay. Many organizations are not sure whether
+              they need a full readiness program, a focused audit, or ongoing support.
+              We can help you determine the best fit during your consultation.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="faq-card h-100">
+            <h3>Preparing for a survey on a short timeline?</h3>
+            <p class="mb-0">
+              If your organization is facing an upcoming accreditation survey or
+              urgent compliance concerns, mention that in your message so we can
+              better understand your timeline and priorities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box text-center">
+        <p class="section-eyebrow mb-2">BlueHaven Healthcare Solutions</p>
+        <h2 class="section-title mb-3">Ready to Create a More Organized Path to Compliance?</h2>
+        <p class="section-subtext mx-auto mb-4">
+          We help healthcare organizations strengthen the systems that support
+          accreditation readiness, documentation consistency, and long-term compliance.
+        </p>
+        <a href="#contact-form" class="btn btn-brand btn-lg">Start the Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-5">
+          <h3 class="footer-brand">BlueHaven Healthcare Solutions</h3>
+          <p class="footer-text mb-0">
+            Accreditation and compliance support for DME providers and small
+            healthcare organizations.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Navigate</h4>
+          <ul class="footer-links list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links list-unstyled">
+            <li><a href="services.html">Compliance Audits</a></li>
+            <li><a href="services.html">Readiness Support</a></li>
+            <li><a href="services.html">Policy Review</a></li>
+            <li><a href="services.html">Ongoing Support</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links list-unstyled">
+            <li><a href="mailto:info@bluehavenhealthcare.com">info@bluehavenhealthcare.com</a></li>
+            <li><a href="tel:+10000000000">(000) 000-0000</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center mt-4 pt-4">
+        <p class="mb-2 mb-md-0">© 2026 BlueHaven Healthcare Solutions. All rights reserved.</p>
+        <p class="mb-0">Compliance Without the Chaos</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
